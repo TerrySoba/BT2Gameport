@@ -557,7 +557,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "Bt2Gameport.dsn",
-      "step": "",
+      "step": "Bt2Gameport.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
