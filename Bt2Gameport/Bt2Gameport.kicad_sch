@@ -3779,6 +3779,12 @@
 		(uuid "3de228fe-769d-4abc-8626-52da57550e28")
 	)
 	(junction
+		(at 50.8 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "42a20232-8911-4136-b545-2027f3b95819")
+	)
+	(junction
 		(at 17.78 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3789,6 +3795,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b38d0d29-6def-46e3-97e6-d5232051367d")
+	)
+	(junction
+		(at 50.8 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8083de9-ac19-4090-91d2-171292aefa1f")
 	)
 	(no_connect
 		(at 137.16 72.39)
@@ -3970,7 +3982,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 115.57) (xy 43.18 115.57)
+			(xy 33.02 115.57) (xy 60.96 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4080,7 +4092,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 113.03) (xy 43.18 113.03)
+			(xy 33.02 113.03) (xy 50.8 113.03)
 		)
 		(stroke
 			(width 0)
@@ -4120,13 +4132,23 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 127) (xy 43.18 127)
+			(xy 33.02 127) (xy 50.8 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3e01cbbc-55b0-41ed-8b09-5f50e41a1eb9")
+	)
+	(wire
+		(pts
+			(xy 45.72 110.49) (xy 45.72 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ea2847f-d838-4390-a325-a3a4102ee0e8")
 	)
 	(wire
 		(pts
@@ -4167,6 +4189,16 @@
 			(type default)
 		)
 		(uuid "486b8e76-3741-48ad-bb0e-5295de980ca9")
+	)
+	(wire
+		(pts
+			(xy 60.96 102.87) (xy 60.96 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cc3117e-37ce-43bf-8e17-9c3ba27899f9")
 	)
 	(wire
 		(pts
@@ -4240,7 +4272,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 124.46) (xy 43.18 124.46)
+			(xy 33.02 124.46) (xy 45.72 124.46)
 		)
 		(stroke
 			(width 0)
@@ -4287,6 +4319,26 @@
 			(type default)
 		)
 		(uuid "86abccf2-b69c-4f5c-9000-aa64002af5ba")
+	)
+	(wire
+		(pts
+			(xy 45.72 116.84) (xy 50.8 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87123cff-52f1-480c-969d-f9fca7cfa7d7")
+	)
+	(wire
+		(pts
+			(xy 60.96 116.84) (xy 60.96 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8819c300-5ae7-421b-840a-85d6cbe2c1c3")
 	)
 	(wire
 		(pts
@@ -4470,6 +4522,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 102.87) (xy 60.96 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0079d12-6394-4ec0-b5be-8d7a11477333")
+	)
+	(wire
+		(pts
 			(xy 85.09 69.85) (xy 91.44 69.85)
 		)
 		(stroke
@@ -4490,7 +4552,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 129.54) (xy 43.18 129.54)
+			(xy 33.02 129.54) (xy 60.96 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4510,7 +4572,17 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 110.49) (xy 43.18 110.49)
+			(xy 45.72 102.87) (xy 50.8 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8737941-b76f-4e56-9143-32b9988462b0")
+	)
+	(wire
+		(pts
+			(xy 33.02 110.49) (xy 45.72 110.49)
 		)
 		(stroke
 			(width 0)
@@ -4650,6 +4722,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 116.84) (xy 60.96 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcf01636-5d00-4360-ada1-526aa92cb878")
+	)
+	(wire
+		(pts
 			(xy 201.93 66.04) (xy 208.28 66.04)
 		)
 		(stroke
@@ -4700,6 +4782,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 124.46) (xy 45.72 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2bd2237-f7c2-4cb2-afcd-2b5cd45ecee4")
+	)
+	(wire
+		(pts
 			(xy 161.29 85.09) (xy 161.29 87.63)
 		)
 		(stroke
@@ -4707,6 +4799,16 @@
 			(type default)
 		)
 		(uuid "f58c6c58-5ee5-4214-8045-a3f77bfdcf65")
+	)
+	(wire
+		(pts
+			(xy 50.8 119.38) (xy 50.8 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9bcb9f2-a9e1-40e6-8269-0726fd97ecef")
 	)
 	(wire
 		(pts
@@ -4727,6 +4829,16 @@
 			(type default)
 		)
 		(uuid "fb663fa9-b140-44db-b507-85531d022069")
+	)
+	(wire
+		(pts
+			(xy 50.8 105.41) (xy 50.8 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd7c86e0-5e64-4ee2-9c38-08da084e302b")
 	)
 	(label "5V"
 		(at 34.29 25.4 90)
@@ -5219,6 +5331,88 @@
 		(uuid "fde052d7-6262-4989-884e-e34a23ce4df4")
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 60.96 125.73 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0f1f8b81-b158-4e54-b197-deb4dda75830")
+		(property "Reference" "R9"
+			(at 63.5 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2kR"
+			(at 63.5 126.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 62.738 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 60.96 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa47998d-e562-41db-bb20-7ee55c14303a")
+		)
+		(pin "2"
+			(uuid "6cae3532-cc04-4513-ad9f-04782f22893e")
+		)
+		(instances
+			(project "Bt2Gameport"
+				(path "/6fb7d914-f9bf-4f98-8df7-2bc98f9721fc"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 71.12 83.82 0)
 		(unit 1)
@@ -5295,6 +5489,88 @@
 			(project "Bt2Gameport"
 				(path "/6fb7d914-f9bf-4f98-8df7-2bc98f9721fc"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 50.8 109.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11b50953-04bf-42e1-976f-4c3d59d08b10")
+		(property "Reference" "R6"
+			(at 53.34 107.9499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2kR"
+			(at 53.34 110.4899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 52.578 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 50.8 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e9ca60a7-7c53-4d7c-95ae-561ce91dc531")
+		)
+		(pin "2"
+			(uuid "93c866e5-f241-46b1-bd3e-443c78d93d29")
+		)
+		(instances
+			(project "Bt2Gameport"
+				(path "/6fb7d914-f9bf-4f98-8df7-2bc98f9721fc"
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -5856,6 +6132,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 60.96 111.76 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "367bcac2-272b-4bf5-b2fc-0d91dea4c046")
+		(property "Reference" "R7"
+			(at 63.5 110.4899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2kR"
+			(at 63.5 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 62.738 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 60.96 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "837cd129-0fd8-48c6-bda2-aab858a4ee13")
+		)
+		(pin "2"
+			(uuid "85915d88-2969-4a2a-8cb4-0235dff9b442")
+		)
+		(instances
+			(project "Bt2Gameport"
+				(path "/6fb7d914-f9bf-4f98-8df7-2bc98f9721fc"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 228.6 55.88 270)
 		(unit 1)
@@ -6401,6 +6759,88 @@
 			(project "Bt2Gameport"
 				(path "/6fb7d914-f9bf-4f98-8df7-2bc98f9721fc"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 50.8 123.19 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "683032f6-c275-436a-bb7d-3594c90a1473")
+		(property "Reference" "R8"
+			(at 53.34 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2kR"
+			(at 53.34 124.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 52.578 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 50.8 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "59bafb45-a44d-4e83-9565-d5e7e1419c9d")
+		)
+		(pin "2"
+			(uuid "4a88a3a5-4343-4574-91f1-4724e98eeb59")
+		)
+		(instances
+			(project "Bt2Gameport"
+				(path "/6fb7d914-f9bf-4f98-8df7-2bc98f9721fc"
+					(reference "R8")
 					(unit 1)
 				)
 			)
